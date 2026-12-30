@@ -7,7 +7,7 @@ public class linkedhashset{
         course.add("Maths");
         course.add("English");
         System.out.println(course);
-        System.out.println(course.contains("Maths"));
+        System.out.println(course.contains("Maths   "));
         course.remove("English");
         System.out.println(course);
         System.out.println("The courses are:" + course.size());
